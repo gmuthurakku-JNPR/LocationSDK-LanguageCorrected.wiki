@@ -36,7 +36,7 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 - Indoor positioning system,
     - Marking and chasing the blue dot in Mist Map.
 - Virtual beacon.
-    - A Beacon, which is not actually present, but we are making an illusion of the beacon’s availability - (It can be done in the mist portal, and we can create and place the beacon anywhere we want)
+    - A Beacon, which is not present, but we are making an illusion of the beacon’s availability - (It can be done in the mist portal, and we can create and place the beacon anywhere we want.).
 - Virtual Proximity notification.
     - Pushing a Notification to the nearest device when there is a need. (Ex: SOS) 
 - Wayfinding
