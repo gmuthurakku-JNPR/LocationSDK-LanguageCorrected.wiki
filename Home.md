@@ -36,7 +36,7 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 - Indoor positioning system,
     - Marking and chasing the blue dot in Mist Map.
 - Virtual beacon.
-    - A Beacon, which is not actually present, but we are making an illusion of the beacon’s availability - (It can be done in mist portal, and we can create and place the beacon anywhere we want)
+    - A Beacon, which is not actually present, but we are making an illusion of the beacon’s availability - (It can be done in the mist portal, and we can create and place the beacon anywhere we want)
 - Virtual Proximity notification.
     - Pushing a Notification to the nearest device when there is a need. (Ex: SOS) 
 - Wayfinding
@@ -48,8 +48,8 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 1. Hardware Requirements:
     <ol type="a">
     <li> <a href=https://www.juniper.net/us/en/products/access-points.html?filters=ble-antenna:vble-array>Mist Access Point with vBLE support (AP)</a> - very important</li>
-    - Mist uses an AP with 16 vBLE Antennas to get the position of device in the floor.
-    <li><b>Android Mobile</b> - since Android emulator doesn’t have Bluetooth support, we need physical device with BLE support to test the SDK.</li>
+    - Mist uses an AP with 16 vBLE Antennas to get the position of the device on the floor.
+    <li><b>Android Mobile</b> - since the Android emulator doesn’t have Bluetooth support, we need a physical device with BLE support to test the SDK.</li>
     </ol>
  
 2. Software Requirements:
@@ -85,14 +85,14 @@ Add `import com.mist.android.*;` to get started.
 ## Installation - Manually using the framework
 While manually setting up SDK, include both 'Mist Core SDK' and 'DR SDK' in your application project.
 * Download 'mist-framework.aar' and 'mist-mobile.aar' from [SDK Releases](https://github.com/mistsys/mist-vble-android-sdk/tree/master/Library)
-* Add following to app/build.gradle in dependencies
+* Add the following to app/build.gradle in dependencies
 
    ```groovy
    implementation(name:'mist-framework', ext:'aar')
    implementation(name:'mist-mobile', ext:'aar')
    implementation fileTree(include: ['*.jar'], dir: 'libs')
    ```
-* In project/build.gradle, add following in repositories, 
+* In project/build.gradle, add the following in repositories, 
 
    ```groovy
    flatDir { dirs 'libs'}
@@ -101,13 +101,13 @@ While manually setting up SDK, include both 'Mist Core SDK' and 'DR SDK' in your
           
 # Concepts 
 #### Things needed to make SDK ready to work.
-There are some of the important steps to be configured initially to get started with an SDK
+There are some important steps to be configured initially to get started with an SDK
 1. App Permissions.    
 2. Access token.
 3. Floor plan - (MistMap)
-4. The positioning of Access point (AP) in floor plan.
+4. The positioning of the Access point (AP) in the floor plan.
 
-And the following are necessary on the need basis,
+And the following are necessary on a need basis,
 1. Path towards the floor plan.
 2. The Virtual beacons as per our needs.
 3. Region/ Zones.
@@ -130,16 +130,16 @@ Mist SDK will require Bluetooth and location services to function on your device
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
    ```
-**ACCESS_BACKGROUND_LOCATION** and **FOREGROUND_SERVICE** permission is required when running the SDK  in background.
+**ACCESS_BACKGROUND_LOCATION** and **FOREGROUND_SERVICE** permission are required when running the SDK  in the background.
 
-Now we are done with adding permissions.The Next step is to create an access token to enroll the device to Mist Cloud.
+Now we are done with adding permissions. The Next step is to create an access token to enrol the device to Mist Cloud.
 
 ## Access Token
 
-Access token is the secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate the identity of an organization to Mist SDK.
+An access token is a secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate an organisation's identity to Mist SDK.
 
 <u>Why is this Access token for?</u>: <br>
-    Mist is the platform that provides a solution to Indoor location Service. So, we must ensure that our potential clients (A Business which wants to use the SDK) should be registered as an organization to our Mist portal.
+    Mist is the platform that provides a solution for Indoor Location Services. So, we must ensure that our potential clients (A Business which wants to use the SDK) should be registered as an organization to our Mist portal.
     <br>
     <u> Token Creation Steps:</u>
 - To create an access token, we should have registered to [Mist portal](https://manage.mist.com/signin.html#!signIn) 
@@ -147,7 +147,7 @@ Access token is the secret key which can be created from the [Mist portal](https
 
 <img width="646" alt="Screenshot 2023-04-15 at 8 26 15 PM" src="https://user-images.githubusercontent.com/122332297/232232499-aaa34657-c2e0-4a86-ba3c-75faa2b15c40.png">
 
-- Create a new invitation. It will ask for the organization name and once you give the name and hit save, you will get your token, Refer the image for better understanding.
+- Create a new invitation. It will ask for the organization name and once you give the name and hit save, you will get your token, Refer to the image for better understanding.
         
 <img width="646" alt="Screenshot 2023-04-15 at 8 26 15 PM" src="https://user-images.githubusercontent.com/122332297/232232538-4dcb2445-b54c-47ec-b8b1-8f2bbaddf16a.png">
 
@@ -156,7 +156,7 @@ Access token is the secret key which can be created from the [Mist portal](https
 ## Floor plan - (MistMap)
 
 - Our goal is to provide Indoor Location service, which entails navigating within buildings. Therefore, we require a map, specifically a floor plan of the building.
-- With the help of mist portal, we can be able to upload the Floor plans and that will act as the Map. We term that as __MistMap__
+- With the help of the mist portal, we can upload the Floor plans, which will act as the Map. We term that as __MistMap__
 
 <u>Maps Supported</u>
 - Mist map: Map Type (jpeg, png, gif)
