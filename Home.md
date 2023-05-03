@@ -23,7 +23,7 @@
 
 # Introduction
 
-The Indoor Location Service and Outdoor Location Service differ significantly. This is because most Outdoor Location Services rely on GPS and other Global Navigation Satellite Systems (GNSS), which are obstructed by buildings' roofs and walls in case of Indoor Location services. Consequently, GPS is not a suitable solution for our case study in terms of accuracy.
+The Indoor Location Service and Outdoor Location Service differ significantly. This is because most Outdoor Location Services rely on GPS and other Global Navigation Satellite Systems (GNSS), which are obstructed by buildings' roofs and walls in the case of Indoor Location services. Consequently, GPS is not a suitable solution for our case study in terms of accuracy.
 To attain Indoor Location Services, we utilize MistSDK, which employs BLE technology for indoor positioning, wayfinding systems, proximity notification, and other functions.
 
 <u><b>MistSDKDR - Mist Software Development Kit Dead Reckoning.</u></b>
@@ -108,14 +108,14 @@ There are some important steps to be configured initially to get started with an
 4. The positioning of the Access point (AP) in the floor plan.
 
 And the following are necessary on a need basis,
-1. Path towards the floor plan.
+1. The path towards the floor plan.
 2. The Virtual beacons as per our needs.
 3. Region/ Zones.
 4. App wakeup.
 
 ## App Permissions
 
-Mist SDK will require Bluetooth and location services to function on your device. Declare the following permission(s) in your application manifest file. For example:
+Mist SDK will require Bluetooth and location services to function on your device. Declare the following permission(s) in your application manifest file. For example
 
    ```xml
     <uses-permission android:name="android.permission.INTERNET" />
@@ -136,13 +136,13 @@ Now we are done with adding permissions. The Next step is to create an access to
 
 ## Access Token
 
-An access token is a secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate an organisation's identity to Mist SDK.
+The Access token is a secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate an organisation's identity to Mist SDK.
 
 <u>Why is this Access token for?</u>: <br>
     Mist is the platform that provides a solution for Indoor Location Services. So, we must ensure that our potential clients (A Business which wants to use the SDK) should be registered as an organization to our Mist portal.
     <br>
     <u> Token Creation Steps:</u>
-- To create an access token, we should have registered to [Mist portal](https://manage.mist.com/signin.html#!signIn) 
+- To create an access token, we should have registered to the [Mist portal](https://manage.mist.com/signin.html#!signIn) 
 - Go to Organization --> Mobile SDK as,        
 
 <img width="646" alt="Screenshot 2023-04-15 at 8 26 15 PM" src="https://user-images.githubusercontent.com/122332297/232232499-aaa34657-c2e0-4a86-ba3c-75faa2b15c40.png">
@@ -187,14 +187,14 @@ Positioning the AP in Mist Portal exactly as it is in the real world is crucial.
 
 <u>How to position the AP in the floor plan in <b>Mist Portal</b></u>
 
-Go to __Location -> Live View -> Setup Floorplan__, from here you can see the list of APs that are claimed to that site and move them around to whereever you want. 
+Go to __Location -> Live View -> Setup Floorplan__, from here you can see the list of APs that are claimmed to that site and move them around to wherever you want.
 
-This is one of the examples of floor plan with AP installed.
+This is one of the examples of floor plans with AP installed.
 
 <img width="601" alt="Screenshot 2023-04-15 at 8 26 46 PM" src="https://user-images.githubusercontent.com/122332297/232232592-96ab55a3-d677-4585-8a27-bdc85eb06344.png">
 
 
-## Path towards the floor plan. - (For Wayfinding use case)
+## The Path towards the floor plan. - (For Wayfinding use case)
 
 Wayfinding paths can be created to help the location estimate gravitate towards the paths drawn out. To generate the path, we can use the Mist portal and define the route directly on the map. For that
 
@@ -202,7 +202,7 @@ Wayfinding paths can be created to help the location estimate gravitate towards 
 - Click the __Wayfinding paths__ button
 <img width="477" alt="Screenshot 2023-04-15 at 8 26 50 PM" src="https://user-images.githubusercontent.com/122332297/232232602-4307212f-6ede-48dc-b529-7e3fddd932db.png">
 
-- You will see the Following options
+- You will see the following options
 <img width="265" alt="Screenshot 2023-04-15 at 8 26 54 PM" src="https://user-images.githubusercontent.com/122332297/232232612-16ebbbc8-3fb5-49ee-9fa3-e43119b56c0c.png">
 
 - Draw paths in areas where there will be people walking and moving through, be sure to draw paths in every area where you intended to utilize the SDK clients.
@@ -212,7 +212,7 @@ for more [https://www.mist.com/documentation/adding-wayfinding-paths/]
 
 ## Virtual Beacons
 
-vBeacons are a Mist-patented technology that enables the provision of proximity-related information. The advantage of vBeacons is that they can be placed anywhere on the floorplan without concerns about battery life or relocation issues. Similar to real beacons, ranging APIs can be used for vBeacons. It’s important to note that these do not act as a stand in for real beacons and are only for proximity-related information. Meaning that placing these vBeacons on your floorplan will not help increase accuracy.
+vBeacons are a Mist-patented technology that enables the provision of proximity-related information. The advantage of vBeacons is that they can be placed anywhere on the floor plan without concerns about battery life or relocation issues. Similar to real beacons, ranging APIs can be used for vBeacons. It’s important to note that these do not act as a stand-in for real beacons and are only for proximity-related information. Meaning that placing these vBeacons on your floorplan will not help increase accuracy.
 
 __To add the vBeacons,__
 - Go to __Location->Live View->__ select the floor plan->click the __Beacons and Zones__
@@ -236,7 +236,7 @@ __To add the vBeacons,__
 - A zone is a customized area defined on the Mist map that enables notifications to be sent to provide location-specific information to customers. We can send notifications when a user enters the specified zone in the Mist portal.
 - To add zones, Go to Location->Live View-> select the floor plan->click the Beacons and Zones.
 - And click add location Zone and drag the area on the floor plan to create the zone.
-- Refer the highlighted area in the image for the zone.
+- Refer to the highlighted area in the image for the zone.
 <img width="282" alt="Screenshot 2023-04-15 at 8 27 18 PM" src="https://user-images.githubusercontent.com/122332297/232232716-94a229c9-3229-4747-ac6e-afe83d879977.png">
     
 As same as virtual beacons, we have options to edit and delete the zones.
@@ -261,7 +261,7 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
     ```kotlin
     import com.mist.android.*
     ```
-    We can also import the specific classes when needed. 
+    We can also import specific classes when needed. 
 
     ```java 
     import com.mist.android.IndoorLocationManager 
@@ -299,7 +299,7 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
     } 
     ```
 4. And override all the required methods as stated in the IndoorLocationCallback so that the app will compile without any issues. 
-5. Start Listening to the beacons which are relevant to organization along with the IndoorLocationCallback. 
+5. Start Listening to the beacons which are relevant to the organization along with the IndoorLocationCallback. 
     
     _Java_:
     ```java 
@@ -330,14 +330,14 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
       void onMapUpdated(MistMap map)
       void onError(ErrorType errorType, String errorMessage)
   
-<u>Optional method</u>
+<u>The optional method can be overridden on a need basis.</u>
       
        default void onReceivedOrgInfo(String tokenName, String orgID)  
 
 <u>onRelativeLocationUpdated</u>
 
 This method is a part of  _IndoorLocationCallback_ and it is mandatory to be overridden. 
-The main purpose of this method is to provide _relativeLocation_ of type _MistPoint_, which provides the detailed information about the current location of the device. 
+The main purpose of this method is to provide _relativeLocation_ of type _MistPoint_, which provides detailed information about the current location of the device. 
 
 ><center> MistPoint </center>
 
@@ -376,7 +376,7 @@ _Kotlin_:
        <li>It will be triggered in the following situations.</li>
        <ul>
            <li>initially when the mobile receives relativeLocation</li>
-           <li>And the current floor plan has been changes - (If user moves from one floor to another)</li>
+           <li>And the current floor plan has been changed - (If the user moves from one floor to another)</li>
        </ul>
        <li>It is also the required method and should be overridden without fail.</li>
   </ul>
@@ -500,13 +500,13 @@ This method will get called if the SDK faces any error rather than getting any p
 ><center> ErrorType </center>
 | Property | What it infers| 
 |----|----|
-.noResponse | This will be thrown when Mist cloud cannot send a response to the device.
-.responseParseError| This will be thrown, if we could not be able to parse the response from Mist server.
+.noResponse | This will be thrown when Mist Cloud cannot send a response to the device.
+.responseParseError| This will be thrown, if we could not able to parse the response from the Mist server.
 .noBeaconsDetected | It will be thrown when there is no beacon available to scan.
 .noConnectionToCloud | It will be thrown when we cannot be able to establish a connection to our __Mist cloud__.
 .noDataConnection | It will be thrown when our device has no internet connection.
 .authFailure | If SDK could not authorize, we will get this issue.
-.serverOverloaded | This error will be thrown if our server is already overloaded, and it cannot process our request.
+.serverOverloaded | This error will be thrown if our server is already overloaded, and cannot process our request.
 .sdkNotStarted | This will be thrown when the SDK itself is not running.
 
 <br>
@@ -533,7 +533,7 @@ override fun onError(errorType: ErrorType?, errorMessage: String?) {
 <u>didReceivedOrgInfo</u>
 
 This method will get called if the SDK can successfully authenticate our organization with an access token.
-It will give is the following values
+It will give the following values
 1. __TokenName__ of type __String__.
 2. __OrgID__ of type __String__.
 
@@ -559,7 +559,7 @@ override fun onReceivedOrgInfo(tokenName: String?, orgID: String?) {
 
 ##### <u>ZoneCallback.</u>
 
-As we already went through, a zone is a custom area defined on the Mist map to get the notification to provide vicinity related information to your customer. And this callback will get triggered when a device enters/exits the defined zone area in the Mist portal.  
+As we already went through, a zone is a custom area defined on the Mist map to get the notification to provide vicinity-related information to your customer. And this callback will get triggered when a device enters/exits the defined zone area in the Mist portal.  
 
 - ```kotlin 
     void didEnterZone(MistZone mistZone);
@@ -674,7 +674,7 @@ override fun didReceivedAllMaps(mistMaps: ArrayList<MistMap>?) {
 
 <u>VirtualBeaconCallback.</u>
 
-As we already know, vBeacon  can provide proximity related information and the good thing is you can move these vBeacon wherever we want to place them in your floorplan and never have to worry about any battery or relocation problems. And it will work as exactly same as physical beacon. 
+As we already know, vBeacon  can provide proximity-related information and the good thing are you can move this vBeacon wherever you want to place them in your floorplan and never have to worry about any battery or relocation problems. And it will work the same as a physical beacon. 
 
 <u>Required methods to be overridden.</u>
 
@@ -700,11 +700,11 @@ _Kotlin_:
 }
 ```
 
-<u>Optional method can be overridden on the need basis.</u>
+<u>Optional method can be overridden on a need basis.</u>
 
 1.  onVirtualBeaconListUpdated
 
-    It will return all the available virtual beacons placed on the floorplan whenever its position and other details are changed from the Mist portal.
+    It will return all the available virtual beacons placed on the floorplan whenever their position and other details are changed from the Mist portal.
 
     ```kotlin
     void onVirtualBeaconListUpdated(MistVirtualBeacon[] virtualBeacons);
@@ -844,7 +844,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     indoorLocationManager.stop()
     ```
 ## 3. setVirtualBeaconCallback
-* It helps us to set VirtualBeacon callback support to our class.. 
+* It helps us to set VirtualBeacon callback support for our class. 
 * the class using this method should implement the VirtualBeaconCallback
 * Usage:
 - Java:
@@ -857,7 +857,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     ```
 
 ## 4. setZoneCallback
-* It helps us to set Zone callback support to our class.. 
+* It helps us to set Zone callback support for our class. 
 * the class using this method should implement the ZoneCallback
 * Usage:
 
@@ -870,7 +870,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     indoorLocationManager.setZoneCallback(this)
     ```
 ## 5. setMapListCallback
-* It helps us to set MapListcallback support to our class.. 
+* It helps us to set MapListcallback support for our class. 
 * the class using this method should implement the setMapsListCallback
 * Usage:
 
@@ -906,7 +906,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 * MistUUID is the unique user id provided to the user who is in the session actively.  
 * This method will give us the current Mist User UUID from the server.  
-* This is a class method, so invocation should be via Name of the class. It's like invoking a static method with a reference to a class Name.  
+* This is a class method, so invocation should be via the name of the class. It's like invoking a static method with a reference to a class Name.  
 * It doesn’t take any arguments.  
 * It returns the unique identifier of type NSUUID to the caller function.
 * Usage
@@ -925,8 +925,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## 8 - clearMistUUID.
 
-* If the user wants to remove the user reference id for some reason, they can use clearMistUUI() method.  
-* It will clear the current session of the user from backend. And the user can call getMistUUID() again if he wishes to create and get a new id for the current user.  
+* If the user wants to remove the user reference id for some reason, they can use clearSavedUUID() method.  
+* It will clear the current session of the user from the backend. And the user can call getMistUUID() again if he wishes to create and get a new id for the current user.  
 * It doesn’t take any arguments.  
 * Usage:  
 
@@ -941,8 +941,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## 9 - saveClientInformation.
 
-* This method saves the client information to the mist server - (client is the current user in the session).   
-* The user can send his name to server via this method, SDK will invoke the API update the username to the server. After this process we can easily find the user in the map via this name.   
+* This method saves the client information to the mist server - (the client is the current user in the session).  
+* The user can send his name to the server via this method, SDK will invoke the API to update the username to the server. After this process, we can easily find the user on the map via this name.   
 * It takes the username and the ClientInformationCallback as a parameter. And it doesn’t return anything. Since this is an asynchronous function, we use ClientInformationCallback to get result from server.
 * Usage: 
 
@@ -977,8 +977,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## ClientInformationCallback.
 
-1. -(void) onSuccess:(NSString*) clientName;
-2. -(void) onError:(ErrorType )errorType andMessage:(NSString*) errorMessage;
+1. public void onSuccess(String clientName);
+2. public void onError(ErrorType errorType, String errorMessage);
 
 <u>OnSuccess</u>
 <br>
