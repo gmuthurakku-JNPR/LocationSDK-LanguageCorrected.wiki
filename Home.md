@@ -949,7 +949,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
 
 - Java:
     ```java
-    indoorLocationManager?.saveClientInformation(" <username> ", with: self)
+    indoorLocationManager.saveClientInformation("<username>",this);
     ```
 - Kotlin:
     ```Kotlin
