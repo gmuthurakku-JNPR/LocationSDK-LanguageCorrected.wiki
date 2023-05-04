@@ -84,7 +84,7 @@ Add `import com.mist.android.*;` to get started.
 
 
 ## Installation - Manually using the framework
-While manually setting up the SDK, including both the "Mist Core SDK" and 'DR SDK' in your application project.
+While manually setting up the SDK, including both the "Mist Core SDK" and "DR SDK" in your application project.
 * Download 'mist-framework.aar' and 'mist-mobile.aar' from [SDK Releases](https://github.com/mistsys/mist-vble-android-sdk/tree/master/Library)
 * Add the following to app/build.gradle in dependencies:
 
