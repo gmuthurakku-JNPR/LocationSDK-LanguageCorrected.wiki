@@ -387,8 +387,8 @@ _Kotlin_:
 | --------------------- | ------------------- | ----------------------------------------------------------------- |
 | name                  | String              | The name of the map.                                              |
 | type                  | String              | The type of the map.                                              |
-| width                 | Integer             | The width of the map.                                             |
-| height                | Integer             | The height of the map.                                            |
+| width                 | Integer             | The width of the map in pixels.                                   |
+| height                | Integer             | The height of the map in pixels.                                  |
 | widthM                | Double              | The width of the map in meters.                                   |
 | heightM               | Double              | The height of the map in meters.                                  |
 | ppm                   | Double              | The number of pixels per meter.                                   |
