@@ -209,17 +209,17 @@ Wayfinding paths can be created to help the location estimate gravitate towards 
 - Draw paths in areas where there will be people walking and moving through; be sure to draw paths in every area where you intend to utilize the SDK clients.
 <img width="310" alt="Screenshot 2023-04-15 at 8 26 59 PM" src="https://user-images.githubusercontent.com/122332297/232232619-f0b3a1b5-9b9a-45bd-8b50-2547c6395116.png">
 
-for more [Adding wayfinding path](https://www.mist.com/documentation/adding-wayfinding-paths/)
+For more, go through https://www.mist.com/documentation/adding-wayfinding-paths/.
 
 ## Virtual Beacons
 
-vBeacons are a Mist-patented technology that enables the provision of proximity-related information. The advantage of vBeacons is that they can be placed anywhere on the floor plan without concerns about battery life or relocation issues. Similar to real beacons, ranging APIs can be used for vBeacons. It’s important to note that these do not act as a stand-in for real beacons and are only for proximity-related information. Meaning that placing these vBeacons on your floorplan will not help increase accuracy.
+vBeacons are a Mist-patented technology that enables the provision of proximity-related information. The advantage of vBeacons is that they can be placed anywhere on the floor plan without concerns about battery life or relocation issues. Similar to real beacons, ranging APIs can be used for vBeacons. It’s important to note that these do not act as stand-ins for real beacons and are only for proximity-related information. Meaning that placing these vBeacons on your floorplan will not help increase accuracy.
 
 __To add the vBeacons,__
-- Go to __Location->Live View->__ select the floor plan->click the __Beacons and Zones__
+- Go to __Location->Live View->__ select the floor plan->click the __beacons and zones__
 <img width="512" alt="Screenshot 2023-04-15 at 8 30 28 PM" src="https://user-images.githubusercontent.com/122332297/232232669-7b02012f-0cbc-4774-9fa5-08f1109508cc.png">
 
-- Now the user can create and move the vBeacon wherever he wants. All the Green circles are vBeacons
+- Now the user can create and move the vBeacon wherever he wants. All the green circles are vBeacons.
 <img width="334" alt="Screenshot 2023-04-15 at 8 27 05 PM" src="https://user-images.githubusercontent.com/122332297/232232694-1e353cfa-7e93-4bea-b953-15e40cad7a46.png">
 
 
@@ -227,7 +227,7 @@ __To add the vBeacons,__
 <img width="330" alt="Screenshot 2023-04-15 at 8 27 09 PM" src="https://user-images.githubusercontent.com/122332297/232232706-fa801797-5392-4e7d-bd4c-6ee8c0058bf4.png">
 
 
-- If you intend to edit a beacon, you should fill the necessary details in the edit popup and save the changes. On the other hand, if you wish to delete a beacon, simply click the "__Delete__" button.
+- If you intend to edit a beacon, you should fill in the necessary details in the edit popup and save the changes. On the other hand, if you wish to delete a beacon, simply click the "__Delete__" button.
 <img width="508" alt="Screenshot 2023-04-15 at 8 27 13 PM" src="https://user-images.githubusercontent.com/122332297/232232711-5f4103b5-d0e6-4829-a782-0f80942be72d.png">
 
 
@@ -235,12 +235,12 @@ __To add the vBeacons,__
 ## Zones
 
 - A zone is a customized area defined on the Mist map that enables notifications to be sent to provide location-specific information to customers. We can send notifications when a user enters the specified zone in the Mist portal.
-- To add zones, Go to Location->Live View-> select the floor plan->click the Beacons and Zones.
-- And click add location Zone and drag the area on the floor plan to create the zone.
+- To add zones, go to Location->Live View, select the floor plan, and click the beacons and zones.
+- And click "Add Location Zone" and drag the area on the floor plan to create the zone.
 - Refer to the highlighted area in the image for the zone.
 <img width="282" alt="Screenshot 2023-04-15 at 8 27 18 PM" src="https://user-images.githubusercontent.com/122332297/232232716-94a229c9-3229-4747-ac6e-afe83d879977.png">
     
-As same as virtual beacons, we have options to edit and delete the zones.
+Similar to virtual beacons, we have options to edit and delete the zones.
 
 ## App Wakeup
 
@@ -273,7 +273,7 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
     import com.mist.android.ClientInformationCallback 
     ```
     
-2. Create and Initialize the SDK with the access token that we get through token creation process.
+2. Create and initialize the SDK with the access token that we get through the token creation process.
 
     _Java_:
     ```java 
@@ -285,7 +285,7 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
     ```kotlin
     private var indoorLocationManager : IndoorLocationManager = IndoorLocationManager.getInstance(this,"<Access Token>") 
     ```
-3. Implement the current class with the  IndoorLocationCallback interface. 
+3. Implement the current class with the IndoorLocationCallback interface. 
    
     _Java_:
     ```java 
@@ -299,8 +299,8 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
       //stmts
     } 
     ```
-4. And override all the required methods as stated in the IndoorLocationCallback so that the app will compile without any issues. 
-5. Start Listening to the beacons which are relevant to the organization along with the IndoorLocationCallback. 
+4. Override all the required methods as stated in the IndoorLocationCallback so that the app will compile without any issues. 
+5. Start listening to the beacons that are relevant to the organization along with the IndoorLocationCallback. 
     
     _Java_:
     ```java 
@@ -311,9 +311,9 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
     indoorLocationManager.start(this) 
     ```
 
-6. Once we have taken all the above steps, we will be able to get all the required information in the respective Callbacks. 
+6. Once we have taken all the above steps, we will be able to get all the required information in the respective callbacks. 
 
-7. There are roughly around five callbacks available, and they are  
+7. There are roughly five callbacks available, and they are  
     <ol type ="a">
         <li>IndoorLocationCallback.</li>
         <li>ZoneCallback.</li>
@@ -337,8 +337,8 @@ In Android, we are using ALTBeacon to achieve AppWakeup.
 
 <u>onRelativeLocationUpdated</u>
 
-This method is a part of  _IndoorLocationCallback_ and it is mandatory to be overridden. 
-The main purpose of this method is to provide _relativeLocation_ of type _MistPoint_, which provides detailed information about the current location of the device. 
+This method is a part of  _IndoorLocationCallback_ and must be overridden. 
+The main purpose of this method is to provide _a relativeLocation_ of type _MistPoint_, which provides detailed information about the current location of the device. 
 
 ><center> MistPoint </center>
 
@@ -376,8 +376,8 @@ _Kotlin_:
    <ul> 
        <li>It will be triggered in the following situations.</li>
        <ul>
-           <li>initially when the mobile receives relativeLocation</li>
-           <li>And the current floor plan has been changed - (If the user moves from one floor to another)</li>
+           <li>initially when the mobile receives relative location</li>
+           <li>And the current floor plan has been changed (if the user moves from one floor to another).</li>
        </ul>
        <li>It is also the required method and should be overridden without fail.</li>
   </ul>
@@ -494,7 +494,7 @@ override fun onMapUpdated(map: MistMap?) {
 
 <u>didErrorOccur(_ withError:,withErrorMessgage).</u>
 
-This method will get called if the SDK faces any error rather than getting any positive response. And it will help us by giving two values
+This method will get called if the SDK faces any error rather than getting any positive response. And it will help us by giving us two values.
 1. errorMessage of type NSString,
 2. errorType of type ErrorType Enum.
 
@@ -534,7 +534,7 @@ override fun onError(errorType: ErrorType?, errorMessage: String?) {
 <u>didReceivedOrgInfo</u>
 
 This method will get called if the SDK can successfully authenticate our organization with an access token.
-It will give the following values
+It will give the following values:
 1. __TokenName__ of type __String__.
 2. __OrgID__ of type __String__.
 
@@ -560,7 +560,7 @@ override fun onReceivedOrgInfo(tokenName: String?, orgID: String?) {
 
 ##### <u>ZoneCallback.</u>
 
-As we already went through, a zone is a custom area defined on the Mist map to get the notification to provide vicinity-related information to your customer. And this callback will get triggered when a device enters/exits the defined zone area in the Mist portal.  
+As we already went through, a zone is a custom area defined on the Mist map to get notification to provide vicinity-related information to your customer. And this callback will get triggered when a device enters/exits the defined zone area in the Mist portal.  
 
 - ```kotlin 
     void didEnterZone(MistZone mistZone);
@@ -571,7 +571,7 @@ As we already went through, a zone is a custom area defined on the Mist map to g
 
 <u>didEnterZone</u>
 
-This callback will be triggered when the app enters our monitoring region - (The area we marked as a zone in our MistMap)
+This callback will be triggered when the app enters our monitoring region (the area we marked as a zone in our MistMap).
 
 <u>Example:</u>
 _Java_:
@@ -590,7 +590,7 @@ override fun didEnterZone(mistZone: MistZone?) {
 
 <u>didExitZone(_ mistZone: MistZone)</u>
 
-This callback will be triggered when the app exits from our monitoring region - (The area we marked as a zone in our MistMap)
+This callback will be triggered when the app exits our monitoring region (the area we marked as a zone in our MistMap).
 Both above methods give us a __mistZone__ object of type __MistZone.__
 
 <u>Example:</u>
@@ -609,7 +609,7 @@ override fun didExitZone(mistZone: MistZone?) {
 }
 ```
 
-> Note: Both methods are optional methods- means that no need to override if any class conforming to ZoneCallback.
+> Note: Both methods are optional, which means that there is no need to override if a class conforms to ZoneCallback.
 
 <br>
 
@@ -653,8 +653,8 @@ override fun didExitZone(mistZone: MistZone?) {
 ```kotlin
 void didReceivedAllMaps(ArrayList<MistMap> mistMaps);
 ```
-1. This callback will give us maps for all sites in the entire organization. It gives us the __array of maps__ which is supposed to be of __MistMap__ type (properties were explained in detail – onMapUpdated callback explanation.).
-2. And it is a mandatory method to be overridden, if the class wants to conform __MapsListCallback__.
+1. This callback will give us maps for all sites in the entire organization. It gives us the __array of maps__, which is supposed to be of the __MistMap__ type (properties were explained in detail in the onMapUpdated callback explanation).
+2. And it is a mandatory method to be overridden if the class wants to conform to __MapsListCallback__.
 
 <u>Example:</u>
 
@@ -675,7 +675,7 @@ override fun didReceivedAllMaps(mistMaps: ArrayList<MistMap>?) {
 
 <u>VirtualBeaconCallback.</u>
 
-As we already know, vBeacon  can provide proximity-related information and the good thing are you can move this vBeacon wherever you want to place them in your floorplan and never have to worry about any battery or relocation problems. And it will work the same as a physical beacon. 
+As we already know, vBeacons can provide proximity-related information, and the good thing is that you can move this vBeacon wherever you want to place it on your floorplan and never have to worry about any battery or relocation problems. It will work the same way as a physical beacon. 
 
 <u>Required methods to be overridden.</u>
 
@@ -727,7 +727,7 @@ override fun onVirtualBeaconListUpdated(virtualBeacons: Array<out MistVirtualBea
    this.availblevBeacons = virtualBeacons
 }
 ```
-It returns the object/ array of Objects of the type __MistVirtualBeacon.__
+It returns the object or array of objects of the type __MistVirtualBeacon.__
 
 <u>Properties of MistVirtualBeacon</u>
 
@@ -807,8 +807,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 ## 1 -  start
 
 <ol type="a">
-    <li> This method will start the MistSDK.</li>
-    <li>It will take an indoorLocationCallback as a parameter.  </li> 
+    <li> This method will start the Mist SDK.</li>
+    <li>It will take an IndoorLocationCallback as a parameter.  </li> 
     <li> And it returns void.</li>
     <li>Usage:</li>
 </ol>
@@ -830,7 +830,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 <ol type="a">
     <li>This method will stop MistSDK.</li>
-    <li> It doesn’t take any arguments and return void </li> 
+    <li> It doesn’t take any arguments and returns void. </li> 
     <li>Usage:</li>
 </ol>
 <br> 
@@ -845,8 +845,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     indoorLocationManager.stop()
     ```
 ## 3. setVirtualBeaconCallback
-* It helps us to set VirtualBeacon callback support for our class. 
-* the class using this method should implement the VirtualBeaconCallback
+* It helps us set up VirtualBeacon callback support for our class. 
+* The class using this method should implement the VirtualBeaconCallback.
 * Usage:
 - Java:
     ```Java
@@ -858,8 +858,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     ```
 
 ## 4. setZoneCallback
-* It helps us to set Zone callback support for our class. 
-* the class using this method should implement the ZoneCallback
+* It helps us set up zone callback support for our class. 
+* The class using this method should implement ZoneCallback.
 * Usage:
 
 - Java:
@@ -871,8 +871,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     indoorLocationManager.setZoneCallback(this)
     ```
 ## 5. setMapListCallback
-* It helps us to set MapListcallback support for our class. 
-* the class using this method should implement the setMapsListCallback
+* It helps us set up MapListcallback support for our class. 
+* The class using this method should implement setMapsListCallback.
 * Usage:
 
 - Java:
@@ -887,7 +887,7 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 <ol type="a">
     <li>This method will return a list of nodes to be traversed when we want to draw the path towards the destination. </li>
-    <li>We should pass the destination - (an object of type Position) as an argument.</li> 
+    <li>We should pass the destination (an object of type Position) as an argument.</li> 
     <li>It will return a sequence of nodes to be traversed in an array format of type <b>[Node]</b>.</li>
     <li>Usage:</li>
 </ol>
@@ -905,11 +905,11 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## 7 - GetMistUUID.
 
-* MistUUID is the unique user id provided to the user who is in the session actively.  
-* This method will give us the current Mist User UUID from the server.  
-* This is a class method, so invocation should be via the name of the class. It's like invoking a static method with a reference to a class Name.  
-* It doesn’t take any arguments.  
-* It returns the unique identifier of type NSUUID to the caller function.
+* MistUUID is the unique user ID provided to the user who is in the session.  
+* This method will give us the current Mist user UUID from the server.  
+* This is a class method, so invocation should be via the name of the class. It's like invoking a static method with a reference to a class name.  
+* It doesn’t need any arguments.  
+* It returns a unique identifier of type NSUUID to the caller function.
 * Usage
 
 <br> 
@@ -926,9 +926,9 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## 8 - clearMistUUID.
 
-* If the user wants to remove the user reference id for some reason, they can use clearSavedUUID() method.  
+* If the user wants to remove the user reference id for some reason, they can use the clearSavedUUID() method.  
 * It will clear the current session of the user from the backend. And the user can call getMistUUID() again if he wishes to create and get a new id for the current user.  
-* It doesn’t take any arguments.  
+* It doesn’t take need arguments.  
 * Usage:  
 
 - Java:
@@ -942,9 +942,9 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 
 ## 9 - saveClientInformation.
 
-* This method saves the client information to the mist server - (the client is the current user in the session).  
-* The user can send his name to the server via this method, SDK will invoke the API to update the username to the server. After this process, we can easily find the user on the map via this name.   
-* It takes the username and the ClientInformationCallback as a parameter. And it doesn’t return anything. Since this is an asynchronous function, we use ClientInformationCallback to get result from server.
+* This method saves the client information to the Mist server (the client is the current user in the session).  
+* The user can send his name to the server via this method, and the SDK will invoke the API to update the username on the server. After this process, we can easily find the user on the map via this name.  
+* It takes the username and the ClientInformationCallback as parameters. It doesn’t return anything. Since this is an asynchronous function, we use ClientInformationCallback to get the result from the server.
 * Usage: 
 
 - Java:
@@ -955,14 +955,12 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
     ```Kotlin
     indoorLocationManager?.saveClientInformation(" <username> ", with: self)
     ```
-<ol type="a" start="6">
-<li> And the result will be returned in ClientInformationCallback.</li>
-</ol>
+* and the result will be returned in ClientInformationCallback.
 
 ## 10 - getClientInformation.
 
 <ol type="a">
-    <li>It fetches the client information from the server and returns to the application in the form of **ClientInformationCallback** </li>
+    <li>It fetches the client information from the server and returns it to the application in the form of **ClientInformationCallback** </li>
     <li>Usage:</li>
 </ol>
 <br> 
@@ -984,8 +982,8 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 <u>OnSuccess</u>
 <br>
 
-1. It will be triggered upon the success of the Updating process.
-2. It will give us the updated clientName. 
+1. It will be triggered upon the success of the updating process.
+2. It will give us the updated client name. 
 
 - Java:
     ```java
@@ -1005,10 +1003,10 @@ It returns the object/ array of Objects of the type __MistVirtualBeacon.__
 <br>
 
 1. This will be triggered if there is a failure in the updating process.
-2. and it will help us by giving two values
+2. It will help us by giving us two values:
     - errorMessage of type __NSString__,
     - errorType of type __ErrorType__ Enum.
-    - (For error type, please go through the list of errors mentioned in the table at the __onError__ section in IndoorLocationCallback.)
+    - (For error type, please go through the list of errors mentioned in the table in the __onError__ section in IndoorLocationCallback.)
 
 - Java:
    ```java
