@@ -5,13 +5,13 @@
 2. [System requirements](#system-requirements)   
 3. [Installation](#installation)
     - [Installation using Maven Central](#installation-using-maven-central)  
-    - [Installation - Manually using framework](#installation-using-maven-central)
+    - [Installation - Manually using the framework](#installation-using-maven-central)
 4. [Concepts](#concepts)
     1. [App Permissions](#app-permissions)
     1. [Access Token](#access-token)
     1. [Floor Plan](#floor-plan---mistmap)
     1. [Positioning AP](#positioning-of-ap)
-    1. [Path towards floor plan](#path-towards-the-floor-plan---for-wayfinding-use-case)
+    1. [A Path towards the floor plan](#path-towards-the-floor-plan---for-wayfinding-use-case)
     1. [Virtual Beacon](#virtual-beacons)
     1. [Zones](#zones)
     1. [App Wakeup](#app-wakeup)                 
@@ -28,10 +28,11 @@ To attain Indoor Location Services, we utilize MistSDK, which employs BLE techno
 
 <u><b>MistSDKDR - Mist Software Development Kit Dead Reckoning.</u></b>
 > By leveraging Mist's 16 vBLE antenna array Access point, Mist SDK facilitates an indoor blue dot experience. With this SDK, you will have the ability to determine the user's location and deliver proximity-based notifications utilizing Mist's patented vBeacon technology.<br><br>__Why the word Dead Reckoning?__ <br>
-MistSDK employs a dead reckoning technique to compute the user's current location. It does so by using their previous location and extrapolating it based on known and estimated speeds over elapsed time. This implies that DR is devised to make use of all available location data that a user had when connected and continues to function as though the client is connected, even when facing disconnections or interruptions in the connection.
+MistSDK employs a dead reckoning technique to compute the user's current location. It does so by extrapolating their previous location based on known and estimated speeds over elapsed time. This implies that DR is devised to make use of all available location data that a user had when connected and continues to function as though the client is connected, even when facing disconnections or interruptions in the connection.
 
 <br>
 <u>Important services offered by our Mist SDK: </u>
+
 
 - Indoor positioning system,
     - Marking and chasing the blue dot in Mist Map.
