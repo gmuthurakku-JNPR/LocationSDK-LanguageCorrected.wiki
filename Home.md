@@ -492,10 +492,10 @@ override fun onMapUpdated(map: MistMap?) {
 } 
 ```
 
-<u>didErrorOccur(_ withError:,withErrorMessgage).</u>
+<u>onError.</u>
 
 This method will get called if the SDK faces any error rather than getting any positive response. And it will help us by giving us two values.
-1. errorMessage of type NSString,
+1. errorMessage of type String,
 2. errorType of type ErrorType Enum.
 
 ><center> ErrorType </center>
@@ -531,7 +531,7 @@ override fun onError(errorType: ErrorType?, errorMessage: String?) {
 } 
 ```
 
-<u>didReceivedOrgInfo</u>
+<u>onReceivedOrgInfo</u>
 
 This method will get called if the SDK can successfully authenticate our organization with an access token.
 It will give the following values:
@@ -794,15 +794,15 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
 
 # Methods Available in IndoorLocationManager
     1. public void start(IndoorLocationCallback indoorLocationCallback);
-    2. void stop();
-    3. void setVirtualBeaconCallback(VirtualBeaconCallback virtualBeaconCallback);
-    4. void setZoneCallback(ZoneCallback zoneCallback);
-    5. void setMapsListCallback(MapsListCallback mapCallback);
-    6. List<Node> getWayFindingPathTo(Position destination);
-    7. static String getMistUUID(Context context);
-    8. static void clearSavedUUID(Context context);
-    9. void saveClientInformation(String clientName, ClientInformationCallback clientInformationCallback);
-    10. void getClientInformation(ClientInformationCallback clientInformationCallback);
+    2. public void stop();
+    3. public void setVirtualBeaconCallback(VirtualBeaconCallback virtualBeaconCallback);
+    4. public void setZoneCallback(ZoneCallback zoneCallback);
+    5. public void setMapsListCallback(MapsListCallback mapCallback);
+    6. public List<Node> getWayFindingPathTo(Position destination);
+    7. public static String getMistUUID(Context context);
+    8. public static void clearSavedUUID(Context context);
+    9. public void saveClientInformation(String clientName, ClientInformationCallback clientInformationCallback);
+    10. public void getClientInformation(ClientInformationCallback clientInformationCallback);
 
 ## 1. start
 
@@ -872,7 +872,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
     ```
 ## 5. setMapListCallback
 * It helps us set up MapListcallback support for our class. 
-* The class using this method should implement setMapsListCallback.
+* The class using this method should implement MapListCallback.
 * Usage:
 
 - Java:
@@ -924,7 +924,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
    var uniqueUserID = IndoorLocationManager.getMistUUID(this)
     ```
 
-## 8. clearMistUUID.
+## 8. clearSavedUUID.
 
 * If the user wants to remove the user reference id for some reason, they can use the clearSavedUUID() method.  
 * It will clear the current session of the user from the backend. And the user can call getMistUUID() again if he wishes to create and get a new id for the current user.  
@@ -1004,7 +1004,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
 
 1. This will be triggered if there is a failure in the updating process.
 2. It will help us by giving us two values:
-    - errorMessage of type __NSString__,
+    - errorMessage of type __String__,
     - errorType of type __ErrorType__ Enum.
     - (For error type, please go through the list of errors mentioned in the table in the __onError__ section in IndoorLocationCallback.)
 
