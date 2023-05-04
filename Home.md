@@ -49,8 +49,8 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 1. Hardware Requirements:
     <ol type="a">
     <li> <a href=https://www.juniper.net/us/en/products/access-points.html?filters=ble-antenna:vble-array>Mist Access Point with vBLE support (AP)</a> - very important</li>
-    - Mist uses an AP with 16 vBLE Antennas to get the position of the device on the floor.
-    <li><b>Android Mobile</b> - since the Android emulator doesn’t have Bluetooth support, we need a physical device with BLE support to test the SDK.</li>
+    - Mist uses an AP with 16 vBLE antennas to get the position of the device on the floor.
+    <li><b>Android Mobile</b>: Since the Android emulator doesn’t have Bluetooth support, we need a physical device with BLE support to test the SDK.</li>
     </ol>
  
 2. Software Requirements:
@@ -58,7 +58,7 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
     <li> Android Studio: 4.0 or later. </li>
     <li> Minimum Android SDK: API 26. </li>
     <li> Target Android SDK: API 29. </li>
-    <li> Access to <a href="https://manage.mist.com/signin.html#!signIn">Mist Account </a>
+    <li> Access to the <a href="https://manage.mist.com/signin.html#!signIn">Mist Account </a>
     <li> Mobile SDK secret</li>
     </ol>
 
