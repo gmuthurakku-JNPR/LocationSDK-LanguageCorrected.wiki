@@ -11,7 +11,7 @@
     1. [Access Token](#access-token)
     1. [Floor Plan](#floor-plan---mistmap)
     1. [Positioning AP](#positioning-of-ap)
-    1. [A Path towards the floor plan](#path-towards-the-floor-plan---for-wayfinding-use-case)
+    1. [A Path towards the floor plan](#the-path-towards-the-floor-plan---for-wayfinding-use-case)
     1. [Virtual Beacon](#virtual-beacons)
     1. [Zones](#zones)
     1. [App Wakeup](#app-wakeup)                 
