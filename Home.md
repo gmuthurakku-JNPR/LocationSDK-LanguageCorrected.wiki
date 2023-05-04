@@ -909,7 +909,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
 * This method will give us the current Mist user UUID from the server.  
 * This is a class method, so invocation should be via the name of the class. It's like invoking a static method with a reference to a class name.  
 * It doesn’t need any arguments.  
-* It returns a unique identifier of type NSUUID to the caller function.
+* It returns a unique identifier of type String to the caller function.
 * Usage
 
 <br> 
