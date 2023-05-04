@@ -65,7 +65,7 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 
 # Installation 
 ## Installation using Maven Central        
-To get started with maven central go to settings.gradle and in plugin management, update
+To get started with Maven Central, go to settings.gradle and in plugin management, update
   
 ```groovy
 pluginManagement { 
@@ -75,7 +75,7 @@ pluginManagement {
    } 
 } 
 ```
-and, Add the following to your app module build.gradle, this will take care of both Mist Core SDK and DR SDK.
+And add the following to your app module build.gradle, this will take care of both the Mist Core SDK and the DR SDK.
 
 ```groovy
 implementation 'com.mist:core-sdk-beta:3.0.1'
@@ -84,16 +84,16 @@ Add `import com.mist.android.*;` to get started.
 
 
 ## Installation - Manually using the framework
-While manually setting up SDK, include both 'Mist Core SDK' and 'DR SDK' in your application project.
+While manually setting up the SDK, including both the "Mist Core SDK" and 'DR SDK' in your application project.
 * Download 'mist-framework.aar' and 'mist-mobile.aar' from [SDK Releases](https://github.com/mistsys/mist-vble-android-sdk/tree/master/Library)
-* Add the following to app/build.gradle in dependencies
+* Add the following to app/build.gradle in dependencies:
 
    ```groovy
    implementation(name:'mist-framework', ext:'aar')
    implementation(name:'mist-mobile', ext:'aar')
    implementation fileTree(include: ['*.jar'], dir: 'libs')
    ```
-* In project/build.gradle, add the following in repositories, 
+* In project/build.gradle, add the following in repositories: 
 
    ```groovy
    flatDir { dirs 'libs'}
@@ -101,22 +101,22 @@ While manually setting up SDK, include both 'Mist Core SDK' and 'DR SDK' in your
 * Add `import com.mist.android.*;` to get started.
           
 # Concepts 
-#### Things needed to make SDK ready to work.
-There are some important steps to be configured initially to get started with an SDK
-1. App Permissions.    
-2. Access token.
-3. Floor plan - (MistMap)
-4. The positioning of the Access point (AP) in the floor plan.
+#### Things needed to make the SDK ready to work.
+There are some mandatory steps to be taken initially to get started with an SDK:
+1. App Permissions    
+2. Access token
+3. Floor plan (MistMap)
+4. The positioning of the access point (AP) in the floor plan
 
-And the following are necessary on a need basis,
-1. The path towards the floor plan.
-2. The Virtual beacons as per our needs.
-3. Region/ Zones.
-4. App wakeup.
+And the following are necessary on a need-based basis:
+1. The path towards the floor plan
+2. The virtual beacons (as per our needs)
+3. Regions and Zones
+4. App wakeup
 
 ## App Permissions
 
-Mist SDK will require Bluetooth and location services to function on your device. Declare the following permission(s) in your application manifest file. For example
+The Mist SDK will require Bluetooth and location services to function on your device. Declare the following permissions in your application manifest file: For example
 
    ```xml
     <uses-permission android:name="android.permission.INTERNET" />
@@ -131,24 +131,24 @@ Mist SDK will require Bluetooth and location services to function on your device
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
    ```
-**ACCESS_BACKGROUND_LOCATION** and **FOREGROUND_SERVICE** permission are required when running the SDK  in the background.
+**ACCESS_BACKGROUND_LOCATION** and **FOREGROUND_SERVICE** permissions are required when running the SDK in the background.
 
-Now we are done with adding permissions. The Next step is to create an access token to enrol the device to Mist Cloud.
+Now we are done with adding permissions. The next step is to create an access token to enrol the device in the Mist Cloud.
 
 ## Access Token
 
-The Access token is a secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate an organisation's identity to Mist SDK.
+The Access token is a secret key which can be created from the [Mist portal](https://manage.mist.com/signin.html#!signIn) to authenticate an organisation's identity to the Mist SDK.
 
-<u>Why is this Access token for?</u>: <br>
-    Mist is the platform that provides a solution for Indoor Location Services. So, we must ensure that our potential clients (A Business which wants to use the SDK) should be registered as an organization to our Mist portal.
+<u>Why is this access token needed?</u>: <br>
+   Mist is the platform that provides a solution for indoor location services. So, we must ensure that our potential clients (a business that wants to use the SDK) are registered as organizations on our Mist portal.
     <br>
     <u> Token Creation Steps:</u>
-- To create an access token, we should have registered to the [Mist portal](https://manage.mist.com/signin.html#!signIn) 
-- Go to Organization --> Mobile SDK as,        
+- To create an access token, we should have registered for the [Mist portal](https://manage.mist.com/signin.html#!signIn) 
+- Go to Organization --> Mobile SDK as        
 
 <img width="646" alt="Screenshot 2023-04-15 at 8 26 15 PM" src="https://user-images.githubusercontent.com/122332297/232232499-aaa34657-c2e0-4a86-ba3c-75faa2b15c40.png">
 
-- Create a new invitation. It will ask for the organization name and once you give the name and hit save, you will get your token, Refer to the image for better understanding.
+- Create a new invitation. It will ask for the organization name, and once you give the name and hit save, you will get your token. Refer to the image for a better understanding.
         
 <img width="646" alt="Screenshot 2023-04-15 at 8 26 15 PM" src="https://user-images.githubusercontent.com/122332297/232232538-4dcb2445-b54c-47ec-b8b1-8f2bbaddf16a.png">
 
@@ -156,39 +156,39 @@ The Access token is a secret key which can be created from the [Mist portal](htt
 
 ## Floor plan - (MistMap)
 
-- Our goal is to provide Indoor Location service, which entails navigating within buildings. Therefore, we require a map, specifically a floor plan of the building.
-- With the help of the mist portal, we can upload the Floor plans, which will act as the Map. We term that as __MistMap__
+- Our goal is to provide indoor location services, which entail navigating within buildings. Therefore, we require a map, specifically a floor plan of the building.
+- With the help of the mist portal, we can upload the floor plans, which will act as the map. We call that MistMap.
 
 <u>Maps Supported</u>
-- Mist map: Map Type (jpeg, png, gif)
+- Mist map: Map type (jpeg, png, gif)
 - Micello
 - Jibestream
 
-Conversion from Mist Coordinates to other maps __Jibestream__:<br>
+Conversion from Mist Coordinates to Other Maps __Jibestream__:<br>
 jibestreamX = (mistX*1000)/mmpp
 jibestreamY = (mistY*1000)/mmpp
 
-Where mmpp is MilliMeterPerPixel which is specific to map and will be provided by jibestream itself
+where mmpp is millimetres per pixel, which is specific to the map and will be provided by Jibestream itself
 
-<u>How to add the Floor Plan in Mist Portal:</u>
+<u>How to add the floor plan to the Mist Portal:</u>
 
-- Go to __Location--> Live View__ – here it will show all of the existing floorplans, if there are none then it will tell you to add the floorplan with a button.
+- Go to __Location-> Live View__. Here it will show all the existing floorplans, if there are none then it will tell you to add the floorplan with a button.
 <img width="731" alt="Screenshot 2023-04-15 at 8 26 32 PM" src="https://user-images.githubusercontent.com/122332297/232232555-c68cd442-fd37-4d93-8a4f-0399a120972d.png">
 
 
-- To add a floor plan, click on the __"Add FloorPlan"__ or __"Import FloorPlan"__ button based on your requirements. You will be prompted to provide a name for the floor. Once you have entered the name, press __"Enter"__, and you will be asked to upload the floor plan image. Simply drag and drop the image into the designated area and click on the __"Upload"__ button.
+- To add a floor plan, click on the __"Add Floor Plan"__ or __"Import Floor Plan"__ button based on your requirements. You will be prompted to provide a name for the floor. Once you have entered the name, press __"Enter,"__, and you will be asked to upload the floor plan image. Simply drag and drop the image into the designated area and click on the __"Upload"__ button.
 <img width="540" alt="Screenshot 2023-04-15 at 8 26 39 PM" src="https://user-images.githubusercontent.com/122332297/232232572-84a5fe71-919d-437b-8881-5ec656be39fa.png">
 
 
-- The final step in configuring the floor plan is to add the PPM (Pixels per meter) value. This indicates the distance in meters that each pixel on the floor plan represents.
+- The final step in configuring the floor plan is to add the PPM (pixels per meter) value. This indicates the distance in meters that each pixel on the floor plan represents.
     
 ## Positioning of AP
 
-Positioning the AP in Mist Portal exactly as it is in the real world is crucial. Failing to do so will result in an inconsistent Mist Point, rendering it useless due to its lack of accuracy.
+Positioning the AP in the Mist Portal exactly as it is in the real world is crucial. Failing to do so will result in an inconsistent mist point, rendering it useless due to its lack of accuracy.
 
-<u>How to position the AP in the floor plan in <b>Mist Portal</b></u>
+<u>How to position AP in the floor plan in the <b>Mist Portal</b></u>
 
-Go to __Location -> Live View -> Setup Floorplan__, from here you can see the list of APs that are claimmed to that site and move them around to wherever you want.
+Go to __Location -> Live View -> Setup Floorplan__, from here, you can see the list of APs that are claimed to that site and move them around to wherever you want.
 
 This is one of the examples of floor plans with AP installed.
 
@@ -203,13 +203,13 @@ Wayfinding paths can be created to help the location estimate gravitate towards 
 - Click the __Wayfinding paths__ button
 <img width="477" alt="Screenshot 2023-04-15 at 8 26 50 PM" src="https://user-images.githubusercontent.com/122332297/232232602-4307212f-6ede-48dc-b529-7e3fddd932db.png">
 
-- You will see the following options
+- You will see the following options:
 <img width="265" alt="Screenshot 2023-04-15 at 8 26 54 PM" src="https://user-images.githubusercontent.com/122332297/232232612-16ebbbc8-3fb5-49ee-9fa3-e43119b56c0c.png">
 
-- Draw paths in areas where there will be people walking and moving through, be sure to draw paths in every area where you intended to utilize the SDK clients.
+- Draw paths in areas where there will be people walking and moving through; be sure to draw paths in every area where you intend to utilize the SDK clients.
 <img width="310" alt="Screenshot 2023-04-15 at 8 26 59 PM" src="https://user-images.githubusercontent.com/122332297/232232619-f0b3a1b5-9b9a-45bd-8b50-2547c6395116.png">
 
-for more [https://www.mist.com/documentation/adding-wayfinding-paths/]
+for more [Adding wayfinding path](https://www.mist.com/documentation/adding-wayfinding-paths/)
 
 ## Virtual Beacons
 
