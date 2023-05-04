@@ -23,11 +23,11 @@
 
 # Introduction
 
-The Indoor Location Service and Outdoor Location Service differ significantly. This is because most Outdoor Location Services rely on GPS and other Global Navigation Satellite Systems (GNSS), which are obstructed by buildings' roofs and walls in the case of Indoor Location services. Consequently, GPS is not a suitable solution for our case study in terms of accuracy.
-To attain Indoor Location Services, we utilize MistSDK, which employs BLE technology for indoor positioning, wayfinding systems, proximity notification, and other functions.
+The indoor location service and outdoor location service differ significantly. This is because most outdoor location services rely on GPS and other Global Navigation Satellite Systems (GNSS), which are obstructed by buildings' roofs and walls in the case of indoor location services. Consequently, GPS is not a suitable solution for our case study in terms of accuracy.
+To attain indoor location services, we utilize MistSDK, which employs BLE technology for indoor positioning, wayfinding systems, proximity notification, and other functions.
 
 <u><b>MistSDKDR - Mist Software Development Kit Dead Reckoning.</u></b>
-> By leveraging Mist's 16 vBLE antenna array Access point, Mist SDK facilitates an indoor blue dot experience. With this SDK, you will have the ability to determine the user's location and deliver proximity-based notifications utilizing Mist's patented vBeacon technology.<br><br>__Why the word Dead Reckoning?__ <br>
+> By leveraging Mist's 16 vBLE antenna array access point, Mist SDK facilitates an indoor blue dot experience. With this SDK, you will have the ability to determine the user's location and deliver proximity-based notifications utilizing Mist's patented vBeacon technology.<br><br>__Why the word "dead reckoning"?__ <br>
 MistSDK employs a dead reckoning technique to compute the user's current location. It does so by extrapolating their previous location based on known and estimated speeds over elapsed time. This implies that DR is devised to make use of all available location data that a user had when connected and continues to function as though the client is connected, even when facing disconnections or interruptions in the connection.
 
 <br>
@@ -35,11 +35,11 @@ MistSDK employs a dead reckoning technique to compute the user's current locatio
 
 
 - Indoor positioning system,
-    - Marking and chasing the blue dot in Mist Map.
+    - Marking and chasing the blue dot in the mist map.
 - Virtual beacon.
     - A Beacon, which is not present, but we are making an illusion of the beacon’s availability - (It can be done in the mist portal, and we can create and place the beacon anywhere we want.).
-- Virtual Proximity notification.
-    - Pushing a Notification to the nearest device when there is a need. (Ex: SOS) 
+- Virtual Proximity Notification.
+    - Pushing a notification to the nearest device when there is a need. (Ex: SOS) 
 - Wayfinding
     - To provide directions to the point of interest.
 
