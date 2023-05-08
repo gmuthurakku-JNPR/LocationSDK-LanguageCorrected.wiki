@@ -78,7 +78,7 @@ pluginManagement {
 And add the following to your app module build.gradle, this will take care of both the Mist Core SDK and the DR SDK.
 
 ```groovy
-implementation 'com.mist:core-sdk-beta:3.0.1'
+implementation 'com.mist:core-sdk:3.0.3'
 ```
 Add `import com.mist.android.*;` to get started.
 
