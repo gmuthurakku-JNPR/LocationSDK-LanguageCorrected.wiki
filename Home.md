@@ -499,23 +499,22 @@ This method will get called if the SDK faces any error rather than getting any p
 2. errorType of type ErrorType Enum.
 
 ><center> ErrorType </center>
-| Possible Error types   |
-| ---------------------- |
-| Enum Name              | Description |
-| EMPTY_SDK_TOKEN        | The SDK token provided is empty or null |
-| INCORRECT_SDK_TOKEN    | The SDK token provided is incorrect or invalid |
-| FAILED_TO_ENROLLED     | There was an error in enrolling the device |
-| EXCEPTION_OCCURRED     | An exception occurred while processing the request |
-| JMAP_CONFIG_ERROR      | There was an error in the JMAP configuration |
-| JMAP_DATA_ERROR        | There was an error in the JMAP data |
-| MICELLO_RELATED_ERROR  | There was an error related to Micello |
-| SDK_NOT_STARTED        | The SDK was not started |
-| NULL_RESPONSE          | The server returned a null response |
-| EMPTY_RESPONSE         | The server returned an empty response |
-| NO_BEACONS_DETECTED    | No beacons were detected |
-| AUTH_FAILURE           | Authentication failed |
+| Enum Name              | Description                                               |
+| ---------------------- | --------------------------------------------------------- |
+| EMPTY_SDK_TOKEN        | The SDK token provided is empty or null                   |
+| INCORRECT_SDK_TOKEN    | The SDK token provided is incorrect or invalid            |
+| FAILED_TO_ENROLLED     | There was an error in enrolling the device                |
+| EXCEPTION_OCCURRED     | An exception occurred while processing the request        |
+| JMAP_CONFIG_ERROR      | There was an error in the JMAP configuration              |
+| JMAP_DATA_ERROR        | There was an error in the JMAP data                       |
+| MICELLO_RELATED_ERROR  | There was an error related to Micello                     |
+| SDK_NOT_STARTED        | The SDK was not started                                   |
+| NULL_RESPONSE          | The server returned a null response                       |
+| EMPTY_RESPONSE         | The server returned an empty response                     |
+| NO_BEACONS_DETECTED    | No beacons were detected                                  |
+| AUTH_FAILURE           | Authentication failed                                     |
 | SERVER_OVERLOADED      | The server is overloaded and unable to handle the request |
-| NO_CONNECTION_TO_CLOUD | There is no connection to the cloud |
+| NO_CONNECTION_TO_CLOUD | There is no connection to the cloud                       |
 <br>
 
 <u>Example:</u>
