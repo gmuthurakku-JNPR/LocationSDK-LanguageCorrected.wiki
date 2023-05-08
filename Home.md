@@ -499,17 +499,23 @@ This method will get called if the SDK faces any error rather than getting any p
 2. errorType of type ErrorType Enum.
 
 ><center> ErrorType </center>
-| Property | What it infers| 
-|----|----|
-.noResponse | This will be thrown when Mist Cloud cannot send a response to the device.
-.responseParseError| This will be thrown, if we could not able to parse the response from the Mist server.
-.noBeaconsDetected | It will be thrown when there is no beacon available to scan.
-.noConnectionToCloud | It will be thrown when we cannot be able to establish a connection to our __Mist cloud__.
-.noDataConnection | It will be thrown when our device has no internet connection.
-.authFailure | If SDK could not authorize, we will get this issue.
-.serverOverloaded | This error will be thrown if our server is already overloaded, and cannot process our request.
-.sdkNotStarted | This will be thrown when the SDK itself is not running.
-
+| Possible Error types   |
+| ---------------------- |
+| Enum Name              | Description |
+| EMPTY_SDK_TOKEN        | The SDK token provided is empty or null |
+| INCORRECT_SDK_TOKEN    | The SDK token provided is incorrect or invalid |
+| FAILED_TO_ENROLLED     | There was an error in enrolling the device |
+| EXCEPTION_OCCURRED     | An exception occurred while processing the request |
+| JMAP_CONFIG_ERROR      | There was an error in the JMAP configuration |
+| JMAP_DATA_ERROR        | There was an error in the JMAP data |
+| MICELLO_RELATED_ERROR  | There was an error related to Micello |
+| SDK_NOT_STARTED        | The SDK was not started |
+| NULL_RESPONSE          | The server returned a null response |
+| EMPTY_RESPONSE         | The server returned an empty response |
+| NO_BEACONS_DETECTED    | No beacons were detected |
+| AUTH_FAILURE           | Authentication failed |
+| SERVER_OVERLOADED      | The server is overloaded and unable to handle the request |
+| NO_CONNECTION_TO_CLOUD | There is no connection to the cloud |
 <br>
 
 <u>Example:</u>
