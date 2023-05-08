@@ -499,7 +499,7 @@ This method will get called if the SDK faces any error rather than getting any p
 2. errorType of type ErrorType Enum.
 
 ><center> ErrorType </center>
-| Enum Name              | Description                                               |
+| Error                  | Description                                               |
 | ---------------------- | --------------------------------------------------------- |
 | EMPTY_SDK_TOKEN        | The SDK token provided is empty or null                   |
 | INCORRECT_SDK_TOKEN    | The SDK token provided is incorrect or invalid            |
