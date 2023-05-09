@@ -411,11 +411,12 @@ _Kotlin_:
 | isLocked              | boolean             | Whether or not the map is locked.                                 |
 
 ><center> MistPath </center>
-| Name     | Data Type           | Description                                                                                                                                                              |
-| -------- | ------------------- | ---------------|
-| name     | String              | The name of the node.                                                                                                                                                    |
-| position | NodePosition        | The position of the node.                                                                                                                                                |
-| edges    | Map<String, String> | A map containing the edges of the node. The keys are the IDs of the nodes that are connected to this node, and the values are the IDs of the edges connecting the nodes. |
+| Name       | Data Type      | Description                              |
+| ---------- | -------------- | ---------------------------------------- |
+| coordinate | String         | The coordinate of the MistPath.          |
+| name       | String         | The name of the MistPath.                |
+| nodes      | List<PathNode> | The list of nodes that make up the path. |
+| pathID     | String         | The ID of the MistPath.                  |
 ><center> Wayfinding </center>
 | Name       | Data Type  | Description                            |
 | ---------- | ---------- | -------------------------------------- |
@@ -456,12 +457,11 @@ _Kotlin_:
 | lat  | Double    | The latitude value of a location  |
 | lng  | Double    | The longitude value of a location |
 ><center> PathNode </center>
-| Name       | Data Type      | Description                              |
-| ---------- | -------------- | ---------------------------------------- |
-| coordinate | String         | The coordinate of the MistPath.          |
-| name       | String         | The name of the MistPath.                |
-| nodes      | List<PathNode> | The list of nodes that make up the path. |
-| pathID     | String         | The ID of the MistPath.                  |
+| Name     | Data Type           | Description                                                                                                                                                              |
+| -------- | ------------------- | ---------------|
+| name     | String              | The name of the node.                                                                                                                                                    |
+| position | NodePosition        | The position of the node.                                                                                                                                                |
+| edges    | Map<String, String> | A map containing the edges of the node. The keys are the IDs of the nodes that are connected to this node, and the values are the IDs of the edges connecting the nodes. |
 ><center> NodePosition </center>
 | Name | Data Type | Description                            |
 | ---- | --------- | -------------------------------------- |
