@@ -831,7 +831,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
     indoorLocationManager.start(this);
     ```
 
-## 2. Stop
+## 2. stop
 
 <ul>
     <li>This method will stop MistSDK.</li>
@@ -908,7 +908,7 @@ It returns the object or array of objects of the type __MistVirtualBeacon.__
    var nodes = indoorLocationManager.getWayFindingPathTo(Position(10.0,10.0))
     ```
 
-## 7. GetMistUUID.
+## 7. getMistUUID.
 
 * MistUUID is the unique user ID provided to the user who is in the session.  
 * This method will give us the current Mist user UUID from the server.  
